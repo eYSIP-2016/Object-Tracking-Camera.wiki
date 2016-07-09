@@ -11,3 +11,4 @@
 * Tested this code using various objects and found that as both code uses center of the object so it was not working.
 * Then we have fixed the center for object tracking algorithm as frame center but removed some checks in object tracking algorithm. This has reduced the robustness of object tracking algorithm as now it may shift the track window of object to similar colored object inside the frame.
 * Now combined both the algorithms and tested it on various objects and found that motors are moving slow because of absence of multithreading. 
+* Then we have created Tutorial on this final combined algorithm and it can be found  [here](https://github.com/eYSIP-2016/Object-Tracking-Camera/tree/master/Tutorials/6.%20Object%20%20Tracking%20using%20a%20Pi-Cam%20interfaced%20on%20a%20Raspberry-Pi)
