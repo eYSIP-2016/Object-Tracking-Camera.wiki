@@ -7,5 +7,5 @@
 * Got one algorithm named "Consensus-based Matching and Tracking of Keypoints for Object Tracking (CMT)". Details for this algorithm can be found [here](https://github.com/eYSIP-2016/Object-Tracking-Camera/wiki/Other-Algorithms)
 * Understood working of CMT.
 * Gathered required knowledge for implementing CMT.
-* Implemented CMT in Python and OpenCV.
+* Implemented CMT in Python and OpenCV. Code can be found [here](https://github.com/eYSIP-2016/Object-Tracking-Camera/tree/master/Other%20Algorithms(Object%20Tracking)/Consensus-based%20Matching%20and%20Tracking%20of%20Keypoints%20for%20Object%20Tracking)
 * Tested CMT code using various objects and found "If object is moving it don't track object but if object stops, it gives bounding box", "If object escapes from the frame and comes back it don't track object again."
