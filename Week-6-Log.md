@@ -1,0 +1,2 @@
+### Improved CAMShift Algorithm with Histogram Equalization
+* As no previous algorithms worked fine so we have searched for other algorithms for object tracking and got this [research paper|http://vgl-ait.org/mdailey/uploads/publication_file/filename/106/Basit-CAMSHIFT.pdf] accidently.
