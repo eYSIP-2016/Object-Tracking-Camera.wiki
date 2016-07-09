@@ -5,6 +5,7 @@
 * Worked on colored object tracking using range of HSV space values of the pixels. It was working fine because only Hue(H) component has color.
 * Tried to create trackbar to track colored object by giving range of HSV space values using trackbar.
 * Created tutorial on colored object tracking using range of HSV color space values. The tutorial can be found at [GitHub](https://github.com/eYSIP-2016/Object-Tracking-Camera/tree/master/Tutorials/1.%20Colored%20object%20tracking%20using%20HSV)
+
 ### Knowing Gimbal
 * Read about Gimbal and its working and applications.
 * Read about Pitch , Yaw, Roll axis.
