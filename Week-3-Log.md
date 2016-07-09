@@ -1,4 +1,4 @@
 * We gave Project presentation 1 on 13/06/2016. It can be found on [GitHub](https://github.com/eYSIP-2016/Object-Tracking-Camera/tree/master/progress-presentation).
 * Created Tutorial on Object Tracking (Based on ROI) using CAMShift algorithm with 2D histogram. It can be found on [GitHub](https://github.com/eYSIP-2016/Object-Tracking-Camera/tree/master/Tutorials/2.%20Object%20tracking(Based%20on%20ROI)).
 * As in CAMShift we can not re-track the object if it escapes and comes back into the frame so we searched for other object tracking algorithms.
-* We got Matrioska tracking algorithm. Which uses keypoints (feature) matching and learning to track the object. Its details can be found on [GitHub](https://github.com/)
+* We got Matrioska tracking algorithm. Which uses keypoints (feature) matching and learning to track the object. Its details can be found on [GitHub](https://github.com/eYSIP-2016/Object-Tracking-Camera/tree/master/Extra%20modules/Matrioska%20Tracker)
